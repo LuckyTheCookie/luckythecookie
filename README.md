@@ -19,8 +19,6 @@ Android app for student life: CROUS menus, Click&Collect orders, reminders and t
 ## 🧰 Other things I've built
 
 - 🚲 **Find My Bike Slot**: BaselHack 2026 team project. ESP32 cameras and a YOLO model count the free spots in bike racks. ([repo](https://github.com/FelixWeik/BaselHack_FindMyBikeSlot_C4))
-- 🗓️ **epiplan**: MCP server to check and register to activities on the my.epitech.eu planning.
-- 🥪 **crousandgo-mcp**: the Crous & Go student menu as MCP tools.
 - 🌐 Client websites, like [Mine de Rien](https://minederiengrapho.fr).
 
 ## 🛠️ Stack
